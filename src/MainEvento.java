@@ -99,6 +99,9 @@ public class MainEvento {
         System.out.println("Il numero totale di eventi: " + p1.numeroEventi());
         //p1.svuotaLista();
         System.out.println(p1.toString());
+        
+
+        
 
 
     }
