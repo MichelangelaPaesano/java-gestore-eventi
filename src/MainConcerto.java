@@ -33,7 +33,7 @@ public class MainConcerto {
         //test dei metodi in associazione a Evento
 
         c1.prenota();
-        System.out.println("Posti prenotati dopo una prenotazione: " + c1.getPostiPrenotati());
+        System.out.println("Posti prenotati: " + c1.getPostiPrenotati());
 
         
         System.out.println("Vuoi effettuare anche una disdetta?");

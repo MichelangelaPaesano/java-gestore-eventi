@@ -79,7 +79,7 @@ public class MainEvento {
 
         //test classe programmaeventi 
 
-        ProgrammaEventi p1 = new ProgrammaEventi("Mostre 2025");
+        /*ProgrammaEventi p1 = new ProgrammaEventi("Mostre 2025");
         Evento e2 = new Evento("Mostra Calimero", LocalDate.of(2030, 12, 18), 45);
         Evento e3 = new Evento("Mostra Geppetto", LocalDate.of(2028, 11, 18), 45);
         Evento e4 = new Evento("Mostra Capperi Fritti", LocalDate.of(2030, 12, 18), 45);
@@ -98,7 +98,7 @@ public class MainEvento {
         p1.numeroEventi();
         System.out.println("Il numero totale di eventi: " + p1.numeroEventi());
         //p1.svuotaLista();
-        System.out.println(p1.toString());
+        System.out.println(p1.toString());*/
         
 
         
